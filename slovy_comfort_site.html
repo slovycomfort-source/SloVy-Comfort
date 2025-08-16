@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SloVy Comfort</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #222;
+    }
+    header {
+      background: #111;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    nav a {
+      color: white;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem;
+      background: url('https://images.unsplash.com/photo-1618354691373-d1f28be0c04a') center/cover no-repeat;
+      color: white;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+    }
+    .hero p {
+      margin: 1rem 0;
+      font-size: 1.2rem;
+    }
+    .btn {
+      background: #ffcc00;
+      color: #111;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .shop {
+      padding: 3rem 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .product {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .contact {
+      padding: 3rem 2rem;
+      background: #eee;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea {
+      margin: 0.5rem 0;
+      padding: 0.8rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #111;
+      color: white;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #ffcc00;
+      color: #111;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SloVy Comfort</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Baggy Comfort, Redefined</h2>
+    <p>Premium sweatpants made for style and relaxation.</p>
+    <a href="#shop" class="btn">Shop Now</a>
+  </section>
+
+  <section id="shop" class="shop">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1618354691373-d1f28be0c04a" alt="Sweatpants 1">
+      <h3>Classic Grey Sweatpants</h3>
+      <p>$49.99</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246" alt="Sweatpants 2">
+      <h3>Black Baggy Sweatpants</h3>
+      <p>$54.99</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1617552126828-927af6d506a4" alt="Sweatpants 3">
+      <h3>Beige Comfort Fit</h3>
+      <p>$52.99</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p style="text-align:center; margin-top:1rem;">Or email us at <b>SloVy.comfort@gmail.com</b></p>
+  </section>
+
+  <footer>
+    <p>© 2025 SloVy Comfort. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
